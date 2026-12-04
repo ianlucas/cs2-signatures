@@ -1,6 +1,6 @@
 # Plugify
 
-Last updated: December 1, 2026 at 1:00:37 AM GMT
+Last updated: December 4, 2026 at 8:19:31 PM GMT
 
 * Manifests: [319757798029483889](https://steamdb.info/depot/2347771/history/?changeid=M:319757798029483889), [4380993310429599899](https://steamdb.info/depot/2347773/history/?changeid=M:4380993310429599899), [1194238290806285559](https://steamdb.info/depot/2347770/history/?changeid=M:1194238290806285559)
 * Repository: https://github.com/untrustedmodders/plugify-plugin-s2sdk
@@ -14,6 +14,13 @@ Last updated: December 1, 2026 at 1:00:37 AM GMT
 <tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
 <tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x0F\x84\x2A\x2A\x2A\x2A\x80\xB8\x2A\x2A\x2A\x2A\x00\x0F\x84\x2A\x2A\x2A\x2A\x80\x3D\x2A\x2A\x2A\x2A\x00\x74\x15</pre></td><td><pre>0F 84 ? ? ? ? 80 B8 ? ? ? ? 00 0F 84 ? ? ? ? 80 3D ? ? ? ? 00 74 15</pre></td></tr>
 <tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x0F\x84\x2A\x2A\x2A\x2A\x44\x0F\xB6\xB8</pre></td><td><pre>0F 84 ? ? ? ? 44 0F B6 B8</pre></td></tr>
+</table>
+
+### CBaseAnimGraph::LookupSequence
+
+<table>
+<tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
+<tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x55\x48\x89\xE5\x41\x54\x49\x89\xF4\x53\x48\x8B\xBF\x2A\x2A\x2A\x2A\x48\x8B\x07\xFF\x50\x70\x48\x85\xC0\x0F\x84\x2A\x2A\x2A\x2A\x48\x8B\x98\x2A\x2A\x2A\x2A\x48\x8B\x03\x48\x89\xDF\xFF\x90\x80\x00\x00\x00\x48\x8B\x90</pre></td><td><pre>55 48 89 E5 41 54 49 89 F4 53 48 8B BF ? ? ? ? 48 8B 07 FF 50 70 48 85 C0 0F 84 ? ? ? ? 48 8B 98 ? ? ? ? 48 8B 03 48 89 DF FF 90 80 00 00 00 48 8B 90</pre></td></tr>
 </table>
 
 ### CBaseEntity::EmitSoundFilter
@@ -169,6 +176,13 @@ Last updated: December 1, 2026 at 1:00:37 AM GMT
 <tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
 <tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x48\x8B\x05\x2A\x2A\x2A\x2A\x48\x85\xC0\x74\x16\x83\xFF\x3F</pre></td><td><pre>48 8B 05 ? ? ? ? 48 85 C0 74 16 83 FF 3F</pre></td></tr>
 <tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x48\x8B\x15\x2A\x2A\x2A\x2A\x48\x85\xD2\x74\x2A\x85\xC9</pre></td><td><pre>48 8B 15 ? ? ? ? 48 85 D2 74 ? 85 C9</pre></td></tr>
+</table>
+
+### OnJumpModern
+
+<table>
+<tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
+<tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x55\x48\x89\xE5\x41\x57\x41\x56\x41\x55\x49\x89\xF5\x41\x54\x53\x48\x89\xFB\x48\x81\xEC\x88\x00\x00\x00\x4C\x8B\x77\x08\x4D\x8B</pre></td><td><pre>55 48 89 E5 41 57 41 56 41 55 49 89 F5 41 54 53 48 89 FB 48 81 EC 88 00 00 00 4C 8B 77 08 4D 8B</pre></td></tr>
 </table>
 
 ### PreloadLibrary
