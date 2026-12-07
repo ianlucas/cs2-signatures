@@ -1,8 +1,8 @@
 # Plugify
 
-Last updated: December 4, 2026 at 8:19:31 PM GMT
+Last updated: December 7, 2026 at 10:58:40 PM GMT
 
-* Manifests: [319757798029483889](https://steamdb.info/depot/2347771/history/?changeid=M:319757798029483889), [4380993310429599899](https://steamdb.info/depot/2347773/history/?changeid=M:4380993310429599899), [1194238290806285559](https://steamdb.info/depot/2347770/history/?changeid=M:1194238290806285559)
+* Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819), [5999080774450858427](https://steamdb.info/depot/2347770/history/?changeid=M:5999080774450858427)
 * Repository: https://github.com/untrustedmodders/plugify-plugin-s2sdk
 * Gamedata: https://github.com/untrustedmodders/plugify-plugin-s2sdk/blob/main/assets/gamedata.jsonc
 
