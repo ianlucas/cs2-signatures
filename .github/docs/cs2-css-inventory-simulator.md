@@ -1,6 +1,6 @@
 # cs2-css-inventory-simulator
 
-Last updated: December 7, 2026 at 10:58:40 PM GMT
+Last updated: December 9, 2026 at 3:40:31 PM GMT
 
 * Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819), [5999080774450858427](https://steamdb.info/depot/2347770/history/?changeid=M:5999080774450858427)
 * Repository: https://github.com/ianlucas/cs2-css-inventory-simulator
@@ -88,7 +88,7 @@ Last updated: December 7, 2026 at 10:58:40 PM GMT
 <tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x40\x56\x57\x41\x54\x48\x83\xEC\x2A\x48\x8B\xF9\x45\x33\xE4</pre></td><td><pre>40 56 57 41 54 48 83 EC ? 48 8B F9 45 33 E4</pre></td></tr>
 </table>
 
-### CCSPlayer_ItemServices::SetWearables
+### CCSPlayer_ItemServices::GiveDefaultWearables
 
 <table>
 <tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
