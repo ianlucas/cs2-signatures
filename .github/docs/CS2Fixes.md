@@ -1,8 +1,8 @@
 # CS2Fixes
 
-Last updated: December 7, 2026 at 10:58:40 PM GMT
+Last updated: December 16, 2026 at 11:09:41 PM GMT
 
-* Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819), [5999080774450858427](https://steamdb.info/depot/2347770/history/?changeid=M:5999080774450858427)
+* Manifests: [134370078972897107](https://steamdb.info/depot/2347770/history/?changeid=M:134370078972897107), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657), [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801)
 * Repository: https://github.com/Source2ZE/CS2Fixes
 * Gamedata: https://github.com/Source2ZE/CS2Fixes/blob/main/gamedata/cs2fixes.jsonc
 
