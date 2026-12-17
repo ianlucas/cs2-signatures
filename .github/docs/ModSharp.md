@@ -1,8 +1,8 @@
 # ModSharp
 
-Last updated: December 16, 2026 at 11:09:41 PM GMT
+Last updated: December 17, 2026 at 2:15:35 AM GMT
 
-* Manifests: [134370078972897107](https://steamdb.info/depot/2347770/history/?changeid=M:134370078972897107), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657), [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801)
+* Manifests: [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657), [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [2937179926468589707](https://steamdb.info/depot/2347770/history/?changeid=M:2937179926468589707)
 * Repository: https://github.com/Kxnrl/modsharp-public
 * Gamedata: https://github.com/Kxnrl/modsharp-public/blob/master/.asset/gamedata/server.games.jsonc, https://github.com/Kxnrl/modsharp-public/blob/master/.asset/gamedata/core.games.jsonc, https://github.com/Kxnrl/modsharp-public/blob/master/.asset/gamedata/engine.games.jsonc
 
