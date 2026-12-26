@@ -1,6 +1,6 @@
 # CS2 Server Signatures Tracker
 
-* **Last updated:** December 25, 2026 at 7:47:31 PM GMT
+* **Last updated:** December 26, 2026 at 3:19:30 PM GMT
 * **Manifests:** [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657), [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [2937179926468589707](https://steamdb.info/depot/2347770/history/?changeid=M:2937179926468589707)
 
 <table>
