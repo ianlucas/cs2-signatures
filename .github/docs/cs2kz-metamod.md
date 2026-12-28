@@ -1,6 +1,6 @@
 # cs2kz-metamod
 
-Last updated: December 17, 2026 at 2:15:35 AM GMT
+Last updated: December 28, 2026 at 4:26:31 AM GMT
 
 * Manifests: [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657), [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [2937179926468589707](https://steamdb.info/depot/2347770/history/?changeid=M:2937179926468589707)
 * Repository: https://github.com/KZGlobalTeam/cs2kz-metamod
@@ -224,6 +224,14 @@ Last updated: December 17, 2026 at 2:15:35 AM GMT
 <tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x40\x55\x53\x56\x57\x41\x57\x48\x8D\xAC\x24\x2A\x2A\x2A\x2A\x48\x81\xEC\x2A\x2A\x2A\x2A\x48\x8B\xF9</pre></td><td><pre>40 55 53 56 57 41 57 48 8D AC 24 ? ? ? ? 48 81 EC ? ? ? ? 48 8B F9</pre></td></tr>
 </table>
 
+### LoopModeGame
+
+<table>
+<tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
+<tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x48\x8D\x05\x2A\x2A\x2A\x2A\x48\x8B\x38\x48\x8B\x07\xFF\x10\x48\x89\xC7\x48\x85\xC0\x74\x2A\x80\x7B\x28\x00\x48\x8B\x00\x48\x8B\x73\x20</pre></td><td><pre>48 8D 05 ? ? ? ? 48 8B 38 48 8B 07 FF 10 48 89 C7 48 85 C0 74 ? 80 7B 28 00 48 8B 00 48 8B 73 20</pre></td></tr>
+<tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x48\x8B\x0D\x2A\x2A\x2A\x2A\x48\x8B\x01\xFF\x10\x48\x85\xC0\x74\x2A\x48\x8B\xC8\x4C\x8B\x00\x48\x8B\x53\x20</pre></td><td><pre>48 8B 0D ? ? ? ? 48 8B 01 FF 10 48 85 C0 74 ? 48 8B C8 4C 8B 00 48 8B 53 20</pre></td></tr>
+</table>
+
 ### MoveInit
 
 <table>
@@ -260,8 +268,8 @@ Last updated: December 17, 2026 at 2:15:35 AM GMT
 
 <table>
 <tr><th>Status</th><th>Platform</th><th>Library</th><th>CODE-Style</th><th>IDA-Style</th></tr>
-<tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x48\x89\x5C\x24\x2A\x57\x48\x83\xEC\x50\x48\x83\x79</pre></td><td><pre>48 89 5C 24 ? 57 48 83 EC 50 48 83 79</pre></td></tr>
 <tr><td>✅</td><td>Linux</td><td>server</td><td><pre>\x55\x48\x89\xE5\x41\x57\x41\x56\x41\x55\x41\x54\x49\x89\xF4\x53\x48\x89\xFB\x48\x83\xEC\x18\x48\x8B\x7F\x38</pre></td><td><pre>55 48 89 E5 41 57 41 56 41 55 41 54 49 89 F4 53 48 89 FB 48 83 EC 18 48 8B 7F 38</pre></td></tr>
+<tr><td>✅</td><td>Windows</td><td>server</td><td><pre>\x48\x89\x5C\x24\x2A\x57\x48\x83\xEC\x50\x48\x83\x79</pre></td><td><pre>48 89 5C 24 ? 57 48 83 EC 50 48 83 79</pre></td></tr>
 </table>
 
 ### PostThink
